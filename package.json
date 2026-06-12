@@ -1,0 +1,17 @@
+{
+  "name": "bai-farmer",
+  "version": "1.0.0",
+  "description": "Automated b.ai credit farming",
+  "type": "module",
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "puppeteer": "^21.0.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
